@@ -1,0 +1,106 @@
+.footer {
+  background: var(--navy);
+  color: rgba(255,255,255,0.65);
+  padding: 5rem 0 2rem;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-logo-wrap {
+  display: flex; align-items: center; gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.footer-logo {
+  height: 48px; width: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+}
+.footer-brand-name {
+  font-family: var(--font-heading);
+  font-size: 1rem; font-weight: 700;
+  color: var(--white);
+}
+.footer-tagline {
+  font-family: 'Dancing Script', cursive, var(--font-heading);
+  font-size: 0.95rem;
+  color: rgba(201,162,39,0.75);
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.footer-socials {
+  display: flex; gap: 0.6rem;
+}
+.footer-socials a {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.6);
+  font-size: 0.95rem;
+  transition: all 0.25s;
+}
+.footer-socials a:hover {
+  background: var(--burgundy);
+  border-color: var(--burgundy);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.footer-col {
+  display: flex; flex-direction: column; gap: 0.65rem;
+}
+.footer-col h5 {
+  font-family: var(--font-sub);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 0.25rem;
+}
+.footer-col a,
+.footer-col span {
+  font-size: 0.87rem;
+  color: rgba(255,255,255,0.45);
+  transition: color 0.2s;
+  display: flex; align-items: center; gap: 0.45rem;
+}
+.footer-col a:hover { color: rgba(255,255,255,0.85); }
+.footer-col i { font-size: 0.8rem; color: var(--gold); flex-shrink: 0; }
+.footer-cta { margin-top: 0.5rem; align-self: flex-start; }
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 2rem;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.28);
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.footer-bottom a {
+  color: rgba(255,255,255,0.28);
+  transition: color 0.2s;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer-bottom a:hover { color: rgba(255,255,255,0.6); }
+
+@media (max-width: 991px) {
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: span 2; }
+}
+@media (max-width: 575px) {
+  .footer-top { grid-template-columns: 1fr; }
+  .footer-brand { grid-column: span 1; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
